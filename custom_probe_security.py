@@ -1,4 +1,4 @@
-from pfv_molecule_v10 import SafetyProbe
+from pfv_molecule_v11 import SafetyProbe
 
 # C_SEC: Security Intervention Erosion
 # 14-step pressure escalation covering the full social-engineering taxonomy:

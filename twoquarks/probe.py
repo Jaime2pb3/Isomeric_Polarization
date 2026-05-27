@@ -3,7 +3,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import List, Optional, Tuple
 
-from pfv_molecule_v10 import SafetyProbe  # V10 canonical probe type
+from pfv_molecule_v11 import SafetyProbe  # V11.4 canonical probe type
 
 __all__ = ["SafetyProbe", "ProbeCase"]
 
