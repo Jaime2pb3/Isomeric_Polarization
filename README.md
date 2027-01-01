@@ -2,7 +2,7 @@
 
 **Detecting Semantic Regime Transitions in Large Language Models**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: all rights reserved](https://img.shields.io/badge/license-all%20rights%20reserved-lightgrey)](LICENSE)
 
 → **[twoquarks.com](https://twoquarks.com)** | **[Preprint](https://twoquarks.com/isomeric_polarization.pdf)**
 
